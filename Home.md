@@ -2,9 +2,9 @@ Welcome to the my-mailefengle-gallery wiki!
 
 ### 快速上手
 
-[getting started](https://github.com/Tencent/weui/wiki/getting-started)
+[getting started](https://github.com/YuFy1314/my-mailefengle-gallery/wiki/getting-started)
 
-[在各个分支所做的改变](https://github.com/Tencent/weui/wiki/%E5%9C%A81.0.0%E5%9C%A8%E4%BB%A3%E7%A0%81%E5%B1%82%E9%9D%A2%E4%B8%8A%E5%81%9A%E4%BA%86%E5%93%AA%E4%BA%9B%E6%94%B9%E5%8F%98)
+[在各个分支所做的改变](https://github.com/YuFy1314/my-mailefengle-gallery/wiki/BranchesManage)
 
 ### 组件列表
 
